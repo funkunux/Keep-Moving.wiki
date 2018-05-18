@@ -1,3 +1,3 @@
-* [home](https://github.com/funkunux/Keep-Moving/wiki)  
-* Programming Languages
+* [[home]] 
+* [[Programming Languages]]
   * [C++](https://github.com/funkunux/Keep-Moving/wiki/Cpp)
