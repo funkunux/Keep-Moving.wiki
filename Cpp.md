@@ -2,8 +2,8 @@
 * [关于引用](https://github.com/funkunux/Keep-Moving/wiki/Cpp#关于引用)  
 * [异常规格说明](https://github.com/funkunux/Keep-Moving/wiki/Cpp#异常规格说明)
 * [模板(Templates)](https://github.com/funkunux/Keep-Moving/wiki/Cpp#模板templates)
-<br/>
-<br/>  
+
+---
 
 ## 关于引用
 ```cpp
@@ -16,8 +16,8 @@ int &ref = num
 int num = 10;
 int * const ref = &num;
 ```  
-<br/>
-<br/>  
+
+---
 
 ## 异常规格说明
 
@@ -31,8 +31,8 @@ int * const ref = &num;
 3、不抛掷任何类型异常的函数声明如下：
 
     void fun() throw();
-<br/>
-<br/>  
+
+---
 
 ## 模板(Templates)
 在C++中，模板分为两类：函数模板和类模板。
