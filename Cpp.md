@@ -1,7 +1,7 @@
 ### [索引](https://github.com/funkunux/Keep-Moving/wiki/Cpp#索引)
 * [关于引用](https://github.com/funkunux/Keep-Moving/wiki/Cpp#关于引用)  
 * [异常规格说明](https://github.com/funkunux/Keep-Moving/wiki/Cpp#异常规格说明)
-* [模板(Templates)](https://github.com/funkunux/Keep-Moving/wiki/Cpp#模板Templates)
+* [模板(Templates)](https://github.com/funkunux/Keep-Moving/wiki/Cpp##模板templates)
 <br/>
 <br/>  
 
@@ -35,3 +35,11 @@ int * const ref = &num;
 <br/>  
 
 ## 模板(Templates)
+在C++中，模板分为两类：函数模板和类模板。
+### 函数模板( Function templates)  
+模板(Templates)使得我们可以生成通用的函数，这些函数能够接受任意数据类型的参数，可返回任意类型的值，而不需要对所有可能的数据类型进行函数重载。这在一定程度上实现了宏（macro）的作用。它们的原型定义可以是下面两种中的任何一个：
+```
+template <class identifier> function_declaration;
+template <typename identifier> function_declaration;
+```
+上面两种原型定义的不同之处在关键字class 或 typename的使用。它们实际是完全等价的，因为两种表达的意思和执行都一模一样。
