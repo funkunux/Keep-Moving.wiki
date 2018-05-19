@@ -111,3 +111,5 @@ int main () {
     return 0;
 }
 ```
+关于模板的应用还有**模板特殊化(Template specialization)** 以及 **模板的参数值(Parameter values for templates)**，具体可参考博文：  
+[C++ 高级篇（一）—— 模板(Templates)](https://blog.csdn.net/zqixiao_09/article/details/51474589)
