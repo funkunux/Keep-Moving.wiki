@@ -1,4 +1,9 @@
-[关于引用](https://github.com/funkunux/Keep-Moving/wiki/Cpp#关于引用)  
+### [索引](https://github.com/funkunux/Keep-Moving/wiki/Cpp#索引)
+* [关于引用](https://github.com/funkunux/Keep-Moving/wiki/Cpp#关于引用)  
+* [异常规格说明](https://github.com/funkunux/Keep-Moving/wiki/Cpp#异常规格说明)
+* [模板(Templates)](https://github.com/funkunux/Keep-Moving/wiki/Cpp#模板(Templates))
+<br/>
+<br/>  
 
 ## 关于引用
 ```
@@ -26,3 +31,7 @@ int * const ref = &num;
 3、不抛掷任何类型异常的函数声明如下：
 
     void fun() throw();
+<br/>
+<br/>  
+
+## 模板(Templates)
