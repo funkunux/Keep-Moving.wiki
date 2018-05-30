@@ -3,13 +3,14 @@
 * [关于引用](https://github.com/funkunux/Keep-Moving/wiki/Cpp#关于引用)  
 * [异常规格说明](https://github.com/funkunux/Keep-Moving/wiki/Cpp#异常规格说明)
 * [模板(Templates)](https://github.com/funkunux/Keep-Moving/wiki/Cpp#模板templates)
+* [使用容器存储类时需要定义无参构造器](https://github.com/funkunux/Keep-Moving/wiki/使用容器存储类时需要定义无参构造器)
 
 ---
 
 ## 关于引用
 ```cpp
 int num = 10;
-int &ref = num
+int &ref = num;
 ```
 可以理解为等价于：
 
