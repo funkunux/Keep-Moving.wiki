@@ -11,7 +11,7 @@
 
 ## 可变参数的宏定义
 ```
-#define debug(format, ...) printf(format, __VA_ARGS__)
+#define debug(format, ...) printf("[%s:%u] "format, __FUNCTION__, __LINE__, __VA_ARGS__)
 ```
 
 ---
