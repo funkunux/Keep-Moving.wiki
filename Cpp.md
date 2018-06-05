@@ -1,10 +1,18 @@
 ### [索引](https://github.com/funkunux/Keep-Moving/wiki/Cpp#索引)
+* [可变参数的宏定义](https://github.com/funkunux/Keep-Moving/wiki/Cpp#可变参数的宏定义)
 * [Standard C++ Library reference](http://www.cplusplus.com/reference/)  
 * [关于引用](https://github.com/funkunux/Keep-Moving/wiki/Cpp#关于引用)  
 * [异常规格说明](https://github.com/funkunux/Keep-Moving/wiki/Cpp#异常规格说明)
 * [模板(Templates)](https://github.com/funkunux/Keep-Moving/wiki/Cpp#模板templates)
 * [使用容器存储类时需要定义无参构造器](https://github.com/funkunux/Keep-Moving/wiki/使用容器存储类时需要定义无参构造器)
 * [[拷贝构造函数]]
+
+---
+
+## 可变参数的宏定义
+```
+#define debug(format, ...) printf(format, __VA_ARGS__)
+```
 
 ---
 
