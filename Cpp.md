@@ -11,7 +11,7 @@
 
 ## 可变参数的宏定义
 ```
-#define debug(format, args...) printf("[%s:%u] "format, __FUNCTION__, __LINE__, ##args)
+#define debug(format, args...) printf("[%s:%u] " format, __FUNCTION__, __LINE__, ##args)
 ```
 参考：[c语言宏定义，可变参数的使用](https://blog.csdn.net/acs713/article/details/6891888)
 
